@@ -1,0 +1,29 @@
+{
+    "tasks": [
+        {
+            "task": "Research system design patterns",
+            "status": "pending"
+        },
+        {
+            "task": "Draft the system design document",
+            "status": "pending"
+        },
+        {
+            "task": "Research system design patterns",
+            "status": "pending"
+        },
+        {
+            "task": "Draft the system design document",
+            "status": "pending"
+        },
+        {
+            "task": "Research system design patterns",
+            "status": "pending"
+        },
+        {
+            "task": "Draft the system design document",
+            "status": "pending"
+        }
+    ],
+    "calendar": []
+}
